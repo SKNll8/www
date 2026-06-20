@@ -1,0 +1,134 @@
+.hero { background: transparent; color: #fff; padding: 0 20px; text-align: center; }
+.hero-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.1); border: 2px solid rgba(255,255,255,0.2);
+  padding: 6px 20px; font-size: 14px; font-weight: 600; margin-bottom: 24px;
+  border-radius: 8px;
+}
+.hero h1 {
+  font-size: 56px; font-weight: 900; margin-bottom: 16px; line-height: 1.1;
+  background: linear-gradient(to right, #fff, #d8b4fe, #fed7aa);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero p { font-size: 20px; color: #94a3b8; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.btn-primary, .btn-outline-light {
+  padding: 14px 32px; font-size: 16px; font-weight: 700;
+  border: 4px solid #000; cursor: pointer; transition: all 0.15s;
+  display: inline-flex; align-items: center; gap: 8px;
+  text-decoration: none;
+}
+.btn-primary {
+  background: #fff; color: #000;
+  box-shadow: 8px 8px 0 0 rgba(0,0,0,1);
+}
+.btn-primary:hover { transform: translate(-2px,-2px); box-shadow: 10px 10px 0 0 rgba(0,0,0,1); }
+.btn-outline-light {
+  background: transparent; color: #fff; border-color: #fff;
+  box-shadow: 8px 8px 0 0 rgba(255,255,255,1);
+}
+.btn-outline-light:hover { background: #fff; color: #000; }
+
+.features-inner, .faq-inner, .contact-inner { max-width: 1200px; margin: 0 auto; }
+.features-header, .faq-header, .contact-header { text-align: center; margin-bottom: 28px; }
+.badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.25);
+  padding: 6px 20px; font-size: 14px; font-weight: 700;
+  border-radius: 8px; margin-bottom: 18px; color: #fff;
+}
+.features-header h2, .faq-header h2, .contact-header h2 {
+  font-size: 42px; font-weight: 900; color: #fff;
+}
+
+.features-grid { display: grid; gap: 20px; grid-template-columns: repeat(2,1fr); max-width: 700px; margin: 0 auto; }
+.feat-card-content { padding: 24px; }
+.feat-icon { font-size: 36px; margin-bottom: 10px; }
+.feat-card-content h3 { font-size: 20px; font-weight: 800; margin-bottom: 6px; color: #fff; }
+.feat-card-content p { color: rgba(255,255,255,0.7); font-size: 14px; }
+
+.faq-inner { max-width: 800px; margin: 0 auto; }
+.accordion { border-radius: 16px; overflow: hidden; }
+.accordion-item { border-bottom: 1px solid rgba(255,255,255,0.1); }
+.accordion-item:last-child { border: none; }
+.accordion-btn {
+  width: 100%; padding: 18px 24px;
+  background: none; border: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 18px; font-weight: 700; text-align: left;
+  color: #fff; transition: background 0.2s;
+}
+.accordion-btn:hover { background: rgba(255,255,255,0.08); }
+.accordion-btn .arrow {
+  font-size: 14px; transition: transform 0.3s;
+  flex-shrink: 0; margin-left: 12px;
+}
+.accordion-btn.active .arrow { transform: rotate(180deg); }
+.accordion-panel {
+  max-height: 0; overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.accordion-panel.open { max-height: 300px; }
+.accordion-panel-inner {
+  padding: 0 24px 20px;
+  font-size: 16px; color: rgba(255,255,255,0.7);
+  border-top: 1px solid rgba(255,255,255,0.1); padding-top: 16px;
+}
+
+.contact-grid { display: grid; gap: 24px; grid-template-columns: 1fr 1fr; max-width: 600px; margin: 0 auto; }
+.info-card-content { padding: 20px; display: flex; align-items: flex-start; gap: 14px; }
+.info-card-content .ico { font-size: 28px; flex-shrink: 0; }
+.info-card-content h4 { font-size: 18px; font-weight: 800; margin-bottom: 4px; color: #fff; }
+.info-card-content p { color: rgba(255,255,255,0.7); font-size: 14px; }
+
+.footer-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px;
+}
+.footer-inner {
+  background: rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 48px 40px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.footer-brand h4 { font-size: 24px; font-weight: 900; color: #fff; margin-bottom: 8px; }
+.footer-brand p { color: rgba(255,255,255,0.7); font-size: 15px; }
+.footer-links { display: flex; gap: 32px; justify-content: center; margin: 28px 0; flex-wrap: wrap; }
+.footer-links a { color: rgba(255,255,255,0.7); font-size: 14px; text-decoration: none; }
+.footer-links a:hover { color: #fff; }
+.footer-social { display: flex; gap: 10px; justify-content: center; margin-bottom: 28px; }
+.footer-social a {
+  width: 40px; height: 40px;
+  background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 14px; font-weight: 700; text-decoration: none;
+}
+.footer-social a:hover { background: rgba(255,255,255,0.2); border-color: #fff; }
+.footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 0 0 20px; }
+.footer-meta p { color: rgba(255,255,255,0.5); font-size: 13px; }
+.footer-meta-links { display: flex; gap: 16px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
+.footer-meta-links a { color: rgba(255,255,255,0.4); font-size: 12px; text-decoration: none; }
+
+@media(max-width:768px){
+  .hero h1{font-size:28px}
+  .hero p{font-size:15px}
+  .hero-btns{flex-direction:column;align-items:center}
+  .hero-btns .btn-primary,.hero-btns .btn-outline-light{width:100%;max-width:240px;justify-content:center;padding:12px 20px;font-size:14px}
+  .features-header h2{font-size:22px}
+  .features-header .badge{font-size:12px;padding:4px 14px}
+  .features-grid{grid-template-columns:1fr;gap:10px}
+  .features-header{margin-bottom:16px!important}
+  .feat-card-content{padding:14px 12px!important}
+  .feat-icon{font-size:20px!important;margin-bottom:6px!important}
+  .feat-card-content h3{font-size:15px!important}
+  .feat-card-content p{font-size:12px!important}
+  .faq-header h2,.contact-header h2{font-size:22px}
+  .footer-inner{padding:32px 24px}
+}

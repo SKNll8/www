@@ -1,0 +1,13 @@
+[Thu Jun 18 08:09:56 2026] PHP 8.0.30 Development Server (http://127.0.0.1:8094) started
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54881 Accepted
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54881 [200]: GET /doAction.php?a=loginout
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54881 Closing
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54883 Accepted
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54883 [200]: GET /auth/login.php
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54883 Closing
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54884 Accepted
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54884 [200]: GET /index.php
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54884 Closing
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54885 Accepted
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54885 [200]: GET /user/user_home.php?id=1
+[Thu Jun 18 08:09:57 2026] 127.0.0.1:54885 Closing

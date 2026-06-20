@@ -1,0 +1,103 @@
+[Thu Jun 18 07:18:31 2026] PHP 8.0.30 Development Server (http://127.0.0.1:8080) started
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:62952 Accepted
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:62952 [200]: GET /
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:62952 Closing
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:57817 Accepted
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:61821 Accepted
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:57817 [200]: GET /assets/lightfall/index-YKsenmWC.css
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:61821 [200]: GET /assets/lightfall/index-Bt07rX6k.js
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:57817 Closing
+[Thu Jun 18 07:19:07 2026] 127.0.0.1:61821 Closing
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:53115 Accepted
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:53115 [200]: GET /article/file_list.php
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:53115 Closing
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:63546 Accepted
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:63546 [200]: GET /ai/chat.php
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:63546 Closing
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:61689 Accepted
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:61689 [200]: GET /auth/login.php
+[Thu Jun 18 07:19:20 2026] 127.0.0.1:61689 Closing
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:65259 Accepted
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:65259 [200]: GET /code.php
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:65259 Closing
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:61439 Accepted
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:61439 [200]: GET /auth/Register.php
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:61439 Closing
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:63284 Accepted
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:63284 [200]: GET /code.php
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:63284 Closing
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:64732 Accepted
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:64732 [200]: GET /user/user_more.php
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:64732 Closing
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:63583 Accepted
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:63583 [200]: GET /article/file.php
+[Thu Jun 18 07:19:21 2026] 127.0.0.1:63583 Closing
+[Thu Jun 18 07:20:21 2026] 127.0.0.1:64529 Accepted
+[Thu Jun 18 07:20:21 2026] 127.0.0.1:64529 [200]: GET /auth/login.php
+[Thu Jun 18 07:20:21 2026] 127.0.0.1:64529 Closing
+[Thu Jun 18 07:20:21 2026] 127.0.0.1:54728 Accepted
+[Thu Jun 18 07:20:21 2026] 127.0.0.1:54728 [200]: GET /code.php
+[Thu Jun 18 07:20:21 2026] 127.0.0.1:54728 Closing
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:53576 Accepted
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:53576 [200]: GET /article/file_list.php
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:53576 Closing
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:64310 Accepted
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:64310 [200]: GET /user/user_more.php
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:64310 Closing
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:62979 Accepted
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:62979 [200]: GET /ai/chat.php
+[Thu Jun 18 07:20:50 2026] 127.0.0.1:62979 Closing
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:56535 Accepted
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:56535 [200]: GET /auth/login.php
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:56535 Closing
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:50206 Accepted
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:50206 [200]: GET /code.php
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:50206 Closing
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:58400 Accepted
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:58400 [200]: GET /auth/Register.php
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:58400 Closing
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:53391 Accepted
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:53391 [200]: GET /code.php
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:53391 Closing
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:64992 Accepted
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:64992 [200]: GET /article/file.php
+[Thu Jun 18 07:20:51 2026] 127.0.0.1:64992 Closing
+[Thu Jun 18 07:21:01 2026] 127.0.0.1:52384 Accepted
+[Thu Jun 18 07:21:01 2026] 127.0.0.1:52384 [200]: GET /auth/login.php
+[Thu Jun 18 07:21:01 2026] 127.0.0.1:52384 Closing
+[Thu Jun 18 07:21:01 2026] 127.0.0.1:64567 Accepted
+[Thu Jun 18 07:21:01 2026] 127.0.0.1:64567 [200]: GET /code.php
+[Thu Jun 18 07:21:01 2026] 127.0.0.1:64567 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63288 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63288 [200]: GET /doAction.php?a=fatie
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63288 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63290 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63290 [200]: GET /article/file_list.php
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63290 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63292 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63292 [200]: GET /doAction.php?a=edit_article
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63292 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63294 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63294 [200]: GET /doAction.php?a=delete_article&id=1
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63294 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63296 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63296 [200]: GET /doAction.php?a=add_comment
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63296 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63298 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63298 [200]: GET /doAction.php?a=updatepic
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63298 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63300 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63300 [200]: GET /doAction.php?a=change_password
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63300 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63301 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63301 [200]: GET /article/file_show.php?id=12
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63301 Closing
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63305 Accepted
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63305 [200]: GET /user/myinfo.php
+[Thu Jun 18 07:21:22 2026] 127.0.0.1:63305 Closing
+[Thu Jun 18 07:22:05 2026] 127.0.0.1:61618 Accepted
+[Thu Jun 18 07:22:05 2026] 127.0.0.1:61618 [200]: GET /article/file_list.php
+[Thu Jun 18 07:22:05 2026] 127.0.0.1:61618 Closing
+[Thu Jun 18 07:22:12 2026] 127.0.0.1:62891 Accepted
+[Thu Jun 18 07:22:12 2026] 127.0.0.1:62891 [200]: GET /article/file_show.php?id=2
+[Thu Jun 18 07:22:12 2026] 127.0.0.1:62891 Closing

@@ -1,0 +1,19 @@
+[Thu Jun 18 08:08:32 2026] PHP 8.0.30 Development Server (http://127.0.0.1:8092) started
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62993 Accepted
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62993 [200]: GET /index.php
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62993 Closing
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62994 Accepted
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62994 [200]: GET /auth/login.php
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62994 Closing
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62995 Accepted
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62995 [200]: GET /auth/Register.php
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62995 Closing
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62996 Accepted
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62996 [200]: GET /user/user_home.php?id=1
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62996 Closing
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62998 Accepted
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62998 [200]: GET /article/file_list.php
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:62998 Closing
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:63000 Accepted
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:63000 [200]: GET /article/file_show.php?id=1
+[Thu Jun 18 08:08:34 2026] 127.0.0.1:63000 Closing
